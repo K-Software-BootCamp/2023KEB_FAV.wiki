@@ -156,6 +156,14 @@ If the server notifies you that your access token has expired,it will automatica
   </details>
 
 <details>
+  <summary>Screen Shot</summary>
+
+<img width="1120" alt="스크린샷 2023-08-22 190402" src="https://github.com/K-Software-BootCamp/2023KEB_FAV/assets/139527412/d100703d-8016-4af6-a3ea-31c318c5bc40">
+
+</details>
+
+
+<details>
   <summary>
     Sign up
   </summary>
@@ -191,6 +199,13 @@ If the server notifies you that your access token has expired,it will automatica
     }
   }
   ```
+</details>
+
+<details>
+  <summary>Screen Shot</summary>
+
+<img width="1120" alt="스크린샷 2023-08-22 190405" src="https://github.com/K-Software-BootCamp/2023KEB_FAV/assets/139527412/bd92cbc0-d342-4c07-97d2-87570bd97976">
+
 </details>
 
 
@@ -441,6 +456,21 @@ Provides the ability to add a device or change a device's farm affiliation.
     }
   ```
 </details>
+
+### Producer Web
+This may not be a lot of data technically, but it's enough to cause cognitive overload. To avoid this, the data has been processed and displayed by layering and filtering to keep the cognitive load within reasonable bounds.
+
+<details>
+  <summary>Screen Shot</summary>
+
+<img width="1107" alt="스크린샷 2023-08-22 191735" src="https://github.com/K-Software-BootCamp/2023KEB_FAV/assets/139527412/e56a2eac-4581-4c01-9064-e19ede819da9">
+<img width="1120" alt="스크린샷 2023-08-23 102139" src="https://github.com/K-Software-BootCamp/2023KEB_FAV/assets/139527412/a541789d-c63c-4fda-9355-e44bc379d0bf">
+<img width="1120" alt="스크린샷 2023-08-23 102035" src="https://github.com/K-Software-BootCamp/2023KEB_FAV/assets/139527412/a297b5b4-8aa1-4c58-9e48-7904ff188ffc">
+
+
+</details>
+
+
 
 ### Clinet Web
 To create a corrected site for consumers to view, the URL was assigned using an edge computing service and converted to a QR code for easy retrieval with a smartphone.
