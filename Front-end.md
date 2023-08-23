@@ -153,7 +153,7 @@ If the server notifies you that your access token has expired,it will automatica
     }
   }
   ```
-  </details>
+  
 
 <details>
   <summary>Screen Shot</summary>
@@ -161,7 +161,7 @@ If the server notifies you that your access token has expired,it will automatica
 <img width="1120" alt="스크린샷 2023-08-22 190402" src="https://github.com/K-Software-BootCamp/2023KEB_FAV/assets/139527412/d100703d-8016-4af6-a3ea-31c318c5bc40">
 
 </details>
-
+</details>
 
 <details>
   <summary>
