@@ -1,4 +1,4 @@
-# we are Tema FAV
+# we are Team FAV
 
 This project was started to develop a monitoring system that allows users to recognize the information of large-scale farms at a glance through large-scale data processing.
 
